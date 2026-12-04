@@ -1,0 +1,2 @@
+# Projeto guiado: estruturas de controle de fluxo e repetição em C#
+Código inicial e solução para o projeto guiado: "Desenvolver estruturas de controle de fluxo condicional e de repetição em C#", parte da coleção "Introdução ao C#" do Microsoft Learn.
